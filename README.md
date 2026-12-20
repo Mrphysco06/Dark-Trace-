@@ -169,4 +169,4 @@ This project is for education and personal use. Never type a password you active
 
 ## License
 
-Add a license of your choice (for example MIT) as a `LICENSE` file, then name it here.
+MIT
