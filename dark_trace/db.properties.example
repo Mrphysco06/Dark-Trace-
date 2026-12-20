@@ -1,0 +1,15 @@
+# Copy this file to "db.properties" (which is git-ignored) and fill it in.
+# Any value can also be set with an environment variable instead.
+
+db.host=localhost
+db.port=3306
+db.name=breach_checker
+
+# Account the app uses (read-only is enough)         env: DARKTRACE_DB_USER / DARKTRACE_DB_PASSWORD
+db.user=darktrace
+db.password=
+
+# Only needed for wordlist.Import (needs INSERT/CREATE/INDEX rights)
+# env: DARKTRACE_IMPORT_USER / DARKTRACE_IMPORT_PASSWORD
+#import.user=root
+#import.password=
