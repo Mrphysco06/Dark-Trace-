@@ -4,7 +4,7 @@
 
 DarkTrace checks a password against the RockYou leak, estimates how strong it really is, and gives it a 0–100 risk score with a plain-English recommendation. Everything runs on your own machine; nothing is sent over the internet.
 
-![DarkTrace screenshot](docs/screenshot.png)
+
 
 ## Features
 
